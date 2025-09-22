@@ -59,7 +59,7 @@ const Sidebar=({SelectedTab,setSelectedTab})=>{
           data-bs-toggle="dropdown"
           aria-expanded="false">
           <img
-            src="https://github.com/mdo.png"
+            src=""
             alt=""
             width="32"
             height="32"
